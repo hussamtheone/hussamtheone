@@ -11,7 +11,7 @@ I'm a developer who enjoys learning new technologies and turning ideas into work
 
 - 🔭 Currently working on **netlux**
 - 🎮 Interests: game development, music, reading and sport
-- 📫 Reach me at **houssamhasnaoui@icloud.com**
+- 📫 Reach me at **hossamhasnaoui@icloud.com**
 
 
 ### 🛠️ Languages & Tools
